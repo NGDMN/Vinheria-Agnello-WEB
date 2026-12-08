@@ -1,6 +1,6 @@
 # Vinheria Agnello — Estoque (C#)
 
-Módulo de persistência em **C# / ASP.NET Core MVC (.NET 8)** para o estoque de vinhos da Vinheria Agnello (PBL FIAP, Sprint 4). Faz o CRUD da tabela `TB_Vinho` do mesmo **Azure SQL** usado pelo site em Java.
+Módulo de persistência em **C# / ASP.NET Core MVC (.NET 10)** para o estoque de vinhos da Vinheria Agnello (PBL FIAP, Sprint 4). Faz o CRUD da tabela `TB_Vinho` do mesmo **Azure SQL** usado pelo site em Java.
 
 > **Ferramenta interna, sem login, para uso apenas local.** Não publique este módulo sem antes acrescentar autenticação e um perfil de administrador (a `TB_Usuario` só tem clientes).
 
@@ -21,7 +21,7 @@ Módulo de persistência em **C# / ASP.NET Core MVC (.NET 8)** para o estoque de
 
 ## Pré-requisitos
 
-- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 - Acesso ao Azure SQL da Vinheria (passos 1 e 2)
 
 ## Configuração
