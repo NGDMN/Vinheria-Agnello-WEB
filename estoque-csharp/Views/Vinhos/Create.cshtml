@@ -1,0 +1,15 @@
+@model Vinho
+@{
+    ViewData["Title"] = "Novo vinho";
+}
+
+<h1>Novo vinho</h1>
+
+<form asp-action="Create" method="post" class="formulario" novalidate>
+    <partial name="_Formulario" model="Model" />
+
+    <div class="acoes">
+        <button type="submit" class="botao">Salvar</button>
+        <a class="botao secundario" asp-action="Index">Cancelar</a>
+    </div>
+</form>

@@ -1,0 +1,82 @@
+@model Vinho
+
+<div asp-validation-summary="ModelOnly" class="erro"></div>
+
+<div class="campo">
+    <label asp-for="Nome"></label>
+    <input asp-for="Nome" maxlength="120" />
+    <span asp-validation-for="Nome" class="erro"></span>
+</div>
+
+<div class="campo">
+    <label asp-for="IdTipo"></label>
+    <select asp-for="IdTipo" asp-items="(SelectList)ViewBag.Tipos">
+        <option value="">Selecione...</option>
+    </select>
+    <span asp-validation-for="IdTipo" class="erro"></span>
+</div>
+
+<div class="campo">
+    <label asp-for="Uva"></label>
+    <input asp-for="Uva" maxlength="150" />
+    <span asp-validation-for="Uva" class="erro"></span>
+</div>
+
+<div class="grade">
+    <div class="campo">
+        <label asp-for="Pais"></label>
+        <input asp-for="Pais" maxlength="60" />
+        <span asp-validation-for="Pais" class="erro"></span>
+    </div>
+    <div class="campo">
+        <label asp-for="Regiao"></label>
+        <input asp-for="Regiao" maxlength="60" />
+        <span asp-validation-for="Regiao" class="erro"></span>
+    </div>
+    <div class="campo">
+        <label asp-for="Safra"></label>
+        <input asp-for="Safra" placeholder="vazio = não vintage" />
+        <span asp-validation-for="Safra" class="erro"></span>
+    </div>
+</div>
+
+<div class="grade">
+    <div class="campo">
+        <label asp-for="TeorAlcoolico"></label>
+        <input asp-for="TeorAlcoolico" inputmode="decimal" />
+        <span asp-validation-for="TeorAlcoolico" class="erro"></span>
+    </div>
+    <div class="campo">
+        <label asp-for="VolumeMl"></label>
+        <input asp-for="VolumeMl" />
+        <span asp-validation-for="VolumeMl" class="erro"></span>
+    </div>
+    <div class="campo">
+        <label asp-for="Preco"></label>
+        <input asp-for="Preco" inputmode="decimal" />
+        <span asp-validation-for="Preco" class="erro"></span>
+    </div>
+    <div class="campo">
+        <label asp-for="Estoque"></label>
+        <input asp-for="Estoque" />
+        <span asp-validation-for="Estoque" class="erro"></span>
+    </div>
+</div>
+
+<div class="campo">
+    <label asp-for="Caracteristicas"></label>
+    <input asp-for="Caracteristicas" maxlength="200" />
+    <span asp-validation-for="Caracteristicas" class="erro"></span>
+</div>
+
+<div class="campo">
+    <label asp-for="Descricao"></label>
+    <textarea asp-for="Descricao" rows="4" maxlength="1000"></textarea>
+    <span asp-validation-for="Descricao" class="erro"></span>
+</div>
+
+<div class="campo">
+    <label asp-for="ImagemUrl"></label>
+    <input asp-for="ImagemUrl" maxlength="300" placeholder="img/vinhos/exemplo.jpeg" />
+    <span asp-validation-for="ImagemUrl" class="erro"></span>
+</div>

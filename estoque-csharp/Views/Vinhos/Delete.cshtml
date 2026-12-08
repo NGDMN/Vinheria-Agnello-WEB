@@ -1,0 +1,16 @@
+@model Vinho
+@{
+    ViewData["Title"] = "Excluir vinho";
+}
+
+<h1>Excluir vinho</h1>
+
+<p>Tem certeza de que deseja excluir <strong>@Model.Nome</strong> do estoque?</p>
+<p class="detalhe">A exclusão é lógica: o vinho deixa de aparecer no estoque e no site, mas o registro continua no banco de dados.</p>
+
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <div class="acoes">
+        <button type="submit" class="botao perigo">Excluir</button>
+        <a class="botao secundario" asp-action="Index">Cancelar</a>
+    </div>
+</form>

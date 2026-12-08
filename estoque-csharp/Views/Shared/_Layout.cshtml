@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Vinheria Agnello</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="topo">
+        <a class="marca" asp-controller="Vinhos" asp-action="Index">Vinheria Agnello <span>Estoque</span></a>
+    </header>
+
+    <main class="conteudo">
+        @if (TempData["Mensagem"] is string mensagem)
+        {
+            <div class="aviso" role="status">@mensagem</div>
+        }
+        @RenderBody()
+    </main>
+
+    <footer class="rodape">
+        Ferramenta interna da Vinheria Agnello &middot; sem login &middot; uso apenas local
+    </footer>
+</body>
+</html>

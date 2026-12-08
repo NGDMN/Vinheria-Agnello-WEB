@@ -1,0 +1,11 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+
+# Segredos locais (a connection string fica em user-secrets, nunca aqui)
+appsettings.Local.json
+appsettings.*.local.json

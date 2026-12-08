@@ -1,0 +1,14 @@
+@model ErroViewModel
+@{
+    ViewData["Title"] = "Erro";
+}
+
+<h1>Algo deu errado</h1>
+<p>Não foi possível concluir a operação. Tente novamente em instantes.</p>
+
+@if (Model.MostrarRequestId)
+{
+    <p class="detalhe">Código da requisição: <code>@Model.RequestId</code></p>
+}
+
+<p><a class="botao" asp-controller="Vinhos" asp-action="Index">Voltar ao estoque</a></p>

@@ -1,0 +1,79 @@
+/* Vinheria Agnello - estoque (mesma paleta do site em Java: estilo.css) */
+:root {
+    --bordo: #6B1E2E;
+    --bordo-escuro: #4A1420;
+    --dourado: #C9A24B;
+    --creme: #F7F1E8;
+    --creme-escuro: #EDE3D3;
+    --texto: #2B1A1A;
+    --texto-secundario: #6E5E5E;
+    --borda: #DCCFBD;
+    --erro: #B3261E;
+    --sucesso: #2E6B3A;
+    --esgotado: #9E9E9E;
+    --fonte-titulo: Georgia, "Times New Roman", serif;
+    --fonte-corpo: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: var(--fonte-corpo);
+    color: var(--texto);
+    background: var(--creme);
+    line-height: 1.55;
+}
+
+h1 { font-family: var(--fonte-titulo); font-weight: 600; margin: 0 0 1rem; }
+
+a { color: var(--bordo); font-weight: 500; }
+a:hover { color: var(--bordo-escuro); }
+:focus-visible { outline: 3px solid var(--dourado); outline-offset: 2px; }
+
+.topo { background: var(--bordo); padding: 1rem 2rem; }
+.topo .marca { color: #fff; font-family: var(--fonte-titulo); font-size: 1.3rem; text-decoration: none; }
+.topo .marca span { color: var(--dourado); font-size: .9rem; margin-left: .5rem; }
+
+.conteudo { max-width: 1000px; margin: 2rem auto; padding: 0 1.5rem; }
+.rodape { text-align: center; color: var(--texto-secundario); font-size: .85rem; padding: 2rem 1rem; }
+
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.barra h1 { margin: 0; }
+
+.aviso { background: #E6F1E8; border: 1px solid var(--sucesso); color: var(--sucesso); padding: .75rem 1rem; border-radius: 6px; margin-bottom: 1rem; }
+.vazio, .detalhe { color: var(--texto-secundario); }
+
+.botao {
+    display: inline-block; padding: .55rem 1.1rem; border: 1px solid var(--bordo); border-radius: 6px;
+    background: var(--bordo); color: #fff; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.botao:hover { background: var(--bordo-escuro); color: #fff; }
+.botao.secundario { background: transparent; color: var(--bordo); }
+.botao.secundario:hover { background: var(--creme-escuro); color: var(--bordo-escuro); }
+.botao.perigo { background: var(--erro); border-color: var(--erro); }
+
+.tabela { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--borda); border-radius: 6px; }
+.tabela th, .tabela td { padding: .65rem .8rem; text-align: left; border-bottom: 1px solid var(--borda); }
+.tabela th { background: var(--creme-escuro); font-size: .85rem; text-transform: uppercase; letter-spacing: .03em; }
+.tabela .num { text-align: right; }
+.tabela .acoes-linha a { margin-right: .75rem; }
+
+.selo { display: inline-block; padding: .1rem .55rem; border-radius: 999px; font-size: .78rem; font-weight: 700; }
+.selo.esgotado { background: #ECECEC; color: #5F5F5F; }
+.selo.disponivel { background: #E6F1E8; color: var(--sucesso); }
+
+.detalhes { display: grid; grid-template-columns: 11rem 1fr; gap: .5rem 1rem; background: #fff; border: 1px solid var(--borda); border-radius: 6px; padding: 1.25rem; }
+.detalhes dt { color: var(--texto-secundario); font-weight: 600; }
+.detalhes dd { margin: 0; }
+
+.formulario { background: #fff; border: 1px solid var(--borda); border-radius: 6px; padding: 1.5rem; }
+.campo { display: flex; flex-direction: column; gap: .25rem; margin-bottom: 1rem; }
+.campo label { font-weight: 600; font-size: .9rem; }
+.campo input, .campo select, .campo textarea {
+    padding: .55rem .7rem; border: 1px solid var(--borda); border-radius: 6px; font: inherit; background: #fff;
+}
+.grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0 1rem; }
+.erro, .field-validation-error, .validation-summary-errors { color: var(--erro); font-size: .85rem; }
+.input-validation-error { border-color: var(--erro) !important; }
+.acoes { display: flex; gap: .75rem; align-items: center; margin-top: 1rem; }
