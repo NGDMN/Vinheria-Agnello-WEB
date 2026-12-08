@@ -42,13 +42,14 @@
 
                                     <%-- Novo tipo: abre um titulo de secao (lista ja vem ordenada por tipo) --%>
                                         <c:if test="${vinho.tipo != tipoAtual}">
-                                            <h2 class="grade-titulo">${vinho.tipo.nome}</h2>
+                                            <h2 class="grade-titulo"><c:out value="${vinho.tipo.nome}" /></h2>
                                             <c:set var="tipoAtual" value="${vinho.tipo}" />
                                         </c:if>
 
                                         <article class="vinho ${vinho.esgotado ? 'vinho-esgotado' : ''}">
                                             <div class="vinho-imagem">
-                                                <img src="${ctx}/${vinho.imagemUrl}"
+                                                <%-- imagemUrl vem do banco (editavel pelo modulo de estoque): sempre escapar --%>
+                                                <img src="<c:out value='${ctx}/${vinho.imagemUrl}' />"
                                                     alt="Garrafa de <c:out value='${vinho.nome}' />" loading="lazy"
                                                     onerror="this.remove()">
                                                 <c:if test="${vinho.esgotado}">
