@@ -17,6 +17,7 @@ Módulo de persistência em **C# / ASP.NET Core MVC (.NET 8)** para o estoque de
 - **Exclusão lógica (soft delete):** excluir marca `ativo = 0`. O vinho some do estoque e do site, mas o registro continua na tabela. O usuário do banco nem tem permissão de `DELETE`.
 - **Acesso a dados:** EF Core (`Microsoft.EntityFrameworkCore.SqlServer`). O schema continua sendo o de `database/ddl_agnello.sql`.
 - **Segurança:** token antiforgery em todos os POST, lista de campos aceitos (`[Bind]`) nos formulários, página de erro detalhada só em Development, connection string fora do código.
+- **Caminho da imagem:** o campo só aceita `img/vinhos/<arquivo>.(jpg|jpeg|png|webp)`. O valor vai para o atributo `src` do site em Java, que também o escapa com `<c:out>` (defesa em duas camadas contra XSS).
 
 ## Pré-requisitos
 

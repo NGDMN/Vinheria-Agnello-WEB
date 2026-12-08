@@ -67,8 +67,12 @@ public class Vinho
     [StringLength(1000, ErrorMessage = "A descrição pode ter no máximo {1} caracteres.")]
     public string? Descricao { get; set; }
 
+    // O site em Java usa este valor no atributo src da imagem: só aceita um arquivo
+    // dentro de img/vinhos/, sem aspas, espaços ou outros caracteres que quebrem o HTML.
     [Display(Name = "Imagem (caminho)")]
     [StringLength(300, ErrorMessage = "O caminho pode ter no máximo {1} caracteres.")]
+    [RegularExpression(@"^img/vinhos/[A-Za-z0-9_-]+\.(jpe?g|png|webp)$",
+        ErrorMessage = "Use o formato img/vinhos/arquivo.jpeg (extensões aceitas: jpg, jpeg, png ou webp).")]
     public string? ImagemUrl { get; set; }
 
     // Soft delete: false = vinho "excluído" (some das telas, mas continua na tabela).
